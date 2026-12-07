@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.env
+*.user
+appsettings.Local.json
+*.log
+.idea/
+.vscode/
+Test thi 1/bin/
+Test thi 1/obj/
